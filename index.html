@@ -1,0 +1,261 @@
+﻿<!DOCTYPE html>
+ <html lang="en">
+	<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naomi Beauty - Professional Makeup & Hair Services</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <h1 class="logo">NAOMI</h1>
+                <ul class="nav-menu">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact" class="cta-nav">Book Now</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-image-container">
+                <img src="https://i.pinimg.com/736x/3c/8f/83/3c8f83b6a910f9a231a121d4b605f467.jpg" alt="Professional Makeup Application" class="hero-image">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-text">
+                <h1 class="hero-headline">Unveiling Your Natural Radiance</h1>
+                <p class="hero-subtitle">Professional makeup artistry and hair services for every occasion</p>
+                <button class="btn btn-primary" onclick="document.getElementById('services').scrollIntoView({behavior: 'smooth'})">Book Your Session</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section - Before & After -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <h2 class="section-title">The Glow Up</h2>
+            <p class="section-subtitle">Witness the Transformations</p>
+            
+            <div class="slider-container">
+                <div class="slider">
+                    <div class="slide fade-in-scroll">
+                        <div class="before-after">
+                            <div class="before-after-img">
+                                <img src="https://i.pinimg.com/736x/ca/28/cb/ca28cbbdc3db5cf1ff776ee001d7026f.jpg" alt="Before">
+                                <span class="label">BEFORE</span>
+                            </div>
+                            <div class="before-after-img">
+                                <img src="https://i.pinimg.com/736x/21/6d/03/216d0331ec116eddc74aa4935cc330b1.jpg" alt="After">
+                                <span class="label">AFTER</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slide fade-in-scroll">
+                        <div class="before-after">
+                            <div class="before-after-img">
+                                <img src="https://i.pinimg.com/736x/26/b2/bf/26b2bfa85e5bd70059e5f783c96976a0.jpg" alt="Before">
+                                <span class="label">BEFORE</span>
+                            </div>
+                            <div class="before-after-img">
+                                <img src="https://i.pinimg.com/736x/6e/00/ca/6e00caafc5eefec9b07c1134788c3bd2.jpg" alt="After">
+                                <span class="label">AFTER</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="slide fade-in-scroll">
+                        <div class="before-after">
+                            <div class="before-after-img">
+                                <img src="https://i.pinimg.com/736x/3d/14/10/3d1410846b160fabbfdf3f4938f6ec49.jpg" alt="Before">
+                                <span class="label">BEFORE</span>
+                            </div>
+                            <div class="before-after-img">
+                                <img src="https://i.pinimg.com/736x/9b/b7/54/9bb7547ca9851a14569cfe2bb8b779ba.jpg" alt="After">
+                                <span class="label">AFTER</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="slider-nav prev" onclick="changeSlide(-1)">&#10094;</button>
+                <button class="slider-nav next" onclick="changeSlide(1)">&#10095;</button>
+            </div>
+
+            <div class="slider-dots">
+                <span class="dot" onclick="currentSlide(0)"></span>
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Menu -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Tailored Excellence for Every Moment</p>
+            
+            <div class="services-grid">
+                <div class="service-card fade-in-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Bridal Makeup</h3>
+                    <p class="service-description">Complete bridal packages with trial sessions and professional makeup application for your special day</p>
+                    <div class="service-pricing">
+                        <span class="price">$250</span>
+                        <span class="price-note">Per Session</span>
+                    </div>
+                    <button class="btn btn-outline">Learn More</button>
+                </div>
+
+                <div class="service-card fade-in-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3>Wig Installation</h3>
+                    <p class="service-description">Expert wig selection, fitting, and styling to enhance your natural beauty and confidence</p>
+                    <div class="service-pricing">
+                        <span class="price">$180</span>
+                        <span class="price-note">Per Session</span>
+                    </div>
+                    <button class="btn btn-outline">Learn More</button>
+                </div>
+
+                <div class="service-card fade-in-scroll">
+                    <div class="service-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Editorial Shoots</h3>
+                    <p class="service-description">High-fashion makeup and hair styling for photoshoots, editorials, and creative projects</p>
+                    <div class="service-pricing">
+                        <span class="price">$300</span>
+                        <span class="price-note">Per Session</span>
+                    </div>
+                    <button class="btn btn-outline">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Client Love</h2>
+            <p class="section-subtitle">What Our Clients Say</p>
+
+            <div class="testimonial-slider">
+                <div class="testimonial-slide fade-in-scroll active">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Naomi transformed my look for my wedding day. Her attention to detail and professionalism was impeccable. I felt absolutely radiant!"</p>
+                        <div class="testimonial-author">
+                            <h4>Sarah Johnson</h4>
+                            <span class="testimonial-role">Bride</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide fade-in-scroll">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"The wig installation was seamless and natural-looking. Naomi is truly an artist and I'll definitely be coming back!"</p>
+                        <div class="testimonial-author">
+                            <h4>Maria Chen</h4>
+                            <span class="testimonial-role">Fashion Enthusiast</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-slide fade-in-scroll">
+                    <div class="testimonial-content">
+                        <p class="testimonial-text">"Working with Naomi for my editorial shoot was amazing. She brought my vision to life with creativity and expertise. Highly recommend!"</p>
+                        <div class="testimonial-author">
+                            <h4>Angela </h4>
+                            <span class="testimonial-role">Photographer</span>
+                        </div>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-dots">
+                <span class="dot" onclick="showTestimonial(0)"></span>
+                <span class="dot active" onclick="showTestimonial(1)"></span>
+                <span class="dot" onclick="showTestimonial(2)"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>NAOMI Beauty</h3>
+                    <p>Professional makeup artistry and hair services for the modern woman.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Naomi Beauty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a href="https://wa.me/1234567890?text=Hello%20Naomi%2C%20I%20would%20like%20to%20book%20a%20session" target="_blank" class="whatsapp-btn" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
